@@ -1,0 +1,30 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+.venv/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# App runtime outputs
+output/
+
+# OS, editor & local AI instructions
+.DS_Store
+.vscode/
+.idea/
+gemini.md
+GEMINI.md
